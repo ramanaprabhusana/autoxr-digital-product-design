@@ -25,4 +25,4 @@ Vehicle buyers struggle to visualize colors, parts, and accessories accurately b
 A premium tier that bundles high realism + showroom and home access + dealer annotations, priced in a value-based range supported by the conjoint findings.
 
 ## Team
-Group work from MGMT 682. Contributors listed in deliverables.
+Group work from MGMT 682. Contributors and guidance listed in deliverables.
